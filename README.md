@@ -33,3 +33,7 @@ Bookmarks are stored in the current browser profile and are not uploaded by this
 - `Codes/` — popup interface and YouTube content scripts/styles.
 - `Assets/` — extension icons.
 - `Documentations/` — additional project documentation.
+
+## Preview
+
+![YouTube Bookmark Marks preview](Assets/ytAddon_Img.png)
