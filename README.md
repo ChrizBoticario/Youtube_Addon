@@ -1,5 +1,7 @@
 # YouTube Bookmark Marks
 
+![YouTube Bookmark Marks preview](Assets/ytAddon_Img.png)
+
 A Chrome Manifest V3 extension for saving up to five timestamp bookmarks on YouTube videos. Bookmarks are stored in the browser and shown as color-coded marks on the video timeline.
 
 ## Install
@@ -34,6 +36,3 @@ Bookmarks are stored in the current browser profile and are not uploaded by this
 - `Assets/` — extension icons.
 - `Documentations/` — additional project documentation.
 
-## Preview
-
-![YouTube Bookmark Marks preview](Assets/ytAddon_Img.png)
