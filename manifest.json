@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Bookmark Marks",
+  "version": "1.1.0",
+  "description": "Save up to 5 color-coded timestamp bookmarks on YouTube videos.",
+  "permissions": ["storage", "tabs"],
+  "action": {
+    "default_title": "YouTube Bookmark Marks",
+    "default_popup": "Codes/popup.html",
+    "default_icon": { "16": "Assets/icon16.png", "48": "Assets/icon48.png", "128": "Assets/icon128.png" }
+  },
+  "icons": { "16": "Assets/icon16.png", "48": "Assets/icon48.png", "128": "Assets/icon128.png" },
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/*"],
+      "js": ["Codes/content.js"],
+      "css": ["Codes/content.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}
