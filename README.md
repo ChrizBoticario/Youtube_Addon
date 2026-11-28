@@ -1,4 +1,4 @@
-# YouTube Bookmark Marks
+# YouTube Bookmark
 
 ![YouTube Bookmark Marks preview](Assets/ytAddon_Img.png)
 
